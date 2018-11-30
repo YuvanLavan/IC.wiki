@@ -5,15 +5,6 @@ A complete supports of Canadian country government the education systems they al
 In the information to receive by the Canadian government immediately approve that conference in Canada. They are eagerly waiting for that moment, but they think about who is the organizer? And what kind of topics to be conducted it?
 That organizer is technoarete research and development association, they have conducted the worldwide conference in a different type of journals like. 
  
-**Back to Back an upcoming Internationals Conferences in Canada 2019-20**
-     
-  a) International conferences engineering and technologies (CSE, EEE, ME, SE, Civil, and etc)
-  b) International conferences business (Banking & Finance, Economics, Management,  Marketing)                        
-  c) International conferences Physical and Life Science (Agriculture, Astronomy, Earth Science, Biology, Chemistry, and etc)               
-  d) International conferences Mathematics (Mathematics, Statistics)
-  e) International conferences Medicine (Neurology, Cardiology, Nursing, Medicine and Medical Sciencf)e, and etc) 
-  f) International conferences Education (Distance education, E-Learning, Teaching, and Learning)
-
 **International conferences engineering and technologies (CSE, EEE, ME, SE, Civil, and etc)**
 
 In generally, engineering classes are going on the universities like face to face 80% of the theoretical class and remaining for 20% supported by the practical, so in this regular life cycle is going on day by day. 
@@ -24,7 +15,7 @@ This is a great opportunity to expose their talent and gaining the more than kno
 
 **International conferences business (Banking & Finance, Economics, Management, Marketing and etc)**
 
-Common three reasons are business persons will participate Canada International conference in 2019.
+Common three reasons are business persons will participate [canada international conferences in 2009](https://en.wikipedia.org/wiki/Conference_Board_of_Canada).
 
 **To Learn->** The Greatest Opportunities to learn from both success and the mistakes of others.
 
