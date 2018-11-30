@@ -4,17 +4,15 @@ Yes, it’s a perfect choice; because the Canadian education system completely d
 A complete supports of Canadian country government the education systems they always try to give the best education to reach all of the peoples. To the wonderful opportunity for Canadian students, researchers, and peoples to participate by organizers are conducting an upcoming [international conferences in Canada 2019](https://conferencenext.com/conferences/canada). 
 In the information to receive by the Canadian government immediately approve that conference in Canada. They are eagerly waiting for that moment, but they think about who is the organizer? And what kind of topics to be conducted it?
 That organizer is technoarete research and development association, they have conducted the worldwide conference in a different type of journals like. 
-
-
-  
+ 
 **Back to Back an upcoming Internationals Conferences in Canada 2019-20**
      
-     a)	International conferences engineering and technologies (CSE, EEE, ME, SE, Civil, and etc)
-     b)	International conferences business (Banking & Finance, Economics, Management,  Marketing)                        
-     c)	International conferences Physical and Life Science (Agriculture, Astronomy, Earth Science, Biology, Chemistry, and etc)               
-     d)	International conferences Mathematics (Mathematics, Statistics)
-     e)	International conferences Medicine (Neurology, Cardiology, Nursing, Medicine and Medical Science, and etc) 
-     f)	International conferences Education (Distance education, E-Learning, Teaching, and Learning)
+  a) International conferences engineering and technologies (CSE, EEE, ME, SE, Civil, and etc)
+  b) International conferences business (Banking & Finance, Economics, Management,  Marketing)                        
+  c) International conferences Physical and Life Science (Agriculture, Astronomy, Earth Science, Biology, Chemistry, and etc)               
+  d) International conferences Mathematics (Mathematics, Statistics)
+  e) International conferences Medicine (Neurology, Cardiology, Nursing, Medicine and Medical Science, and etc) 
+  f) International conferences Education (Distance education, E-Learning, Teaching, and Learning)
 
 **International conferences engineering and technologies (CSE, EEE, ME, SE, Civil, and etc)**
 
