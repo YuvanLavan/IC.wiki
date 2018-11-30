@@ -11,7 +11,7 @@ That organizer is technoarete research and development association, they have co
   b) International conferences business (Banking & Finance, Economics, Management,  Marketing)                        
   c) International conferences Physical and Life Science (Agriculture, Astronomy, Earth Science, Biology, Chemistry, and etc)               
   d) International conferences Mathematics (Mathematics, Statistics)
-  e) International conferences Medicine (Neurology, Cardiology, Nursing, Medicine and Medical Science, and etc) 
+  e) International conferences Medicine (Neurology, Cardiology, Nursing, Medicine and Medical Sciencf)e, and etc) 
   f) International conferences Education (Distance education, E-Learning, Teaching, and Learning)
 
 **International conferences engineering and technologies (CSE, EEE, ME, SE, Civil, and etc)**
